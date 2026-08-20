@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_anova_relief",
+  "source_file": "AANOVA1.sas",
+  "source_blob_sha": "d17a6692f25b8be377197e997db82bd596e56db4",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "PROC ANOVA on inline DATALINES (relief-by-brand); self-contained, no edits needed beyond the standard obs cap. Runs unmodified."
+}

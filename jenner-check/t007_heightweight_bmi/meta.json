@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_heightweight_bmi",
+  "source_file": "Height and weight.sas",
+  "source_blob_sha": "62b27bf9aed08ad6168f06e01aa7f7fc58692472",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "Their own original DATA step (not a textbook example) computing BMI/status from sashelp.class, plus PROC SQL ALTER TABLE and PROC PRINT. Original script targets a personal 'sem4' libref (a course-folder path); substituted a local libname pointing at a bundled scratch dir so the script runs unmodified otherwise."
+}

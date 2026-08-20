@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T11:29:43.234415+00:00",
+  "_captured_run_id": "r_8d18f691587148b9a4e6405eea0e7a6f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA FERTILIZER",
+    "NOTE: Processing inline DATALINES (13 lines)",
+    "NOTE: Read 13 rows from DATALINES.",
+    "NOTE: Wrote FERTILIZER (13 rows, 2 columns).",
+    "NOTE: DATA elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

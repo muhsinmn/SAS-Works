@@ -1,0 +1,26 @@
+                                           Job Score Analysis using PROC REG
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: JOBSCORE                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4      2495.96648    623.99162     49.58    0.0003
+Error                   5        62.93352     12.58670                    
+Corrected Total         9      2558.90000                                 
+
+Root MSE           3.54777    R-Square            0.9754
+Dependent Mean      75.10000    Adj R-Sq            0.9557
+Coeff Var          4.72407
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  -95.55939        12.82483     -7.45    0.0007
+TEST1             1    0.17631         0.06616      2.66    0.0446
+TEST2             1   -0.22344         0.14354     -1.56    0.1803
+TEST3             1    1.74602         0.27770      6.29    0.0015
+TEST4             1    0.26865         0.18424      1.46    0.2046
+

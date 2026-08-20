@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sql_innerjoin",
+  "source_file": "SQL11.sas",
+  "source_blob_sha": "86cec0b9018c8c8755972fbf8c775251b53c1c27",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "PROC SQL INNER JOIN across two inline DATALINES tables; self-contained, runs unmodified."
+}

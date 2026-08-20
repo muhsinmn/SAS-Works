@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_ttest_groups",
+  "source_file": "ATTEST2.sas",
+  "source_blob_sha": "c6f591c9572fdae86442bd39c8af10d08ff480b9",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "PROC TTEST independent-groups comparison on inline DATALINES; uses the unusual 'DATA TTEST PLOTS;' two-dataset-name multi-output DATA step syntax, handled correctly. Self-contained, runs unmodified."
+}

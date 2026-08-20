@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T11:29:43.234415+00:00",
+  "_captured_run_id": "r_1068484d467e4bff8fdb945ddac5b316",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA DRINKERS",
+    "NOTE: Processing inline DATALINES (12 lines)",
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: Wrote DRINKERS (12 rows, 3 columns).",
+    "NOTE: DATA elapsed:"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
