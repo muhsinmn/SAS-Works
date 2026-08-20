@@ -1,0 +1,26 @@
+                         The TTEST Procedure                          
+                          Variable:  HEIGHT                           
+
+BRAND              N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+A                  7   25.6429    3.9021    1.4748   20.0000   32.0000
+B                  8   43.8125    9.8196    3.4717   25.0000   56.0000
+Diff (1-2)            -18.1696                                        
+
+BRAND       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+A                 22.0340   25.6429        29.2517            2.5145    3.9021            8.5926
+B                 35.6031   43.8125        52.0219            6.4925    9.8196           19.9855
+Diff (1-2)       -26.7541  -18.1696        -9.5852            5.5660    7.6778           12.3692
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            13     -4.57    0.0005
+Satterthwaite  Unequal         9.4     -4.82    0.0008
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      6.33    0.0388
+

@@ -1,0 +1,15 @@
+
+  Obs     Name  gender  Age  weightkg  heightinmtr  new_col            bmi       status  column1  column2
+    1  Amir     M        13     43.13      1.55448           17.8488064695  underweight                 .
+    2  Bethany  F        14     47.67      1.62052           18.1524964813  overweight                  .
+    5  Ethan    M        15     59.02       1.7272           19.7839928552  overweight                  .
+    6  Fiona    F        13    41.768       1.5367           17.6874610972  underweight                 .
+    7  George   M        14     52.21       1.6637           18.8626914169  overweight                  .
+   10  Julia    F        15    49.032       1.6256            18.554626953  overweight                  .
+   11  Kevin    M        16     65.83       1.7907           20.5294912878                              .
+   12  Lily     F        14    44.265       1.5748           17.8488260202  underweight                 .
+   14  Nadia    F        13    42.222      1.56972           17.1354067533  underweight                 .
+   15  Oscar    M        15    58.112      1.70688           19.9461850171  overweight                  .
+   17  Quinn    M        13      45.4       1.6002           17.7299422374  underweight                 .
+   19  Samuel   M        14     54.48       1.6764           19.3857137026  overweight                  .
+

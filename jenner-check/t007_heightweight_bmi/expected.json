@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T11:29:43.234415+00:00",
+  "_captured_run_id": "r_1ed10403251a4d8484d7360deb7fa562",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library SEM4 does not exist.",
+    "NOTE: Library SEM4 assigned path=./sem4data.",
+    "NOTE: DATA sem4.myclass",
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: Wrote sem4.myclass (19 rows, 8 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

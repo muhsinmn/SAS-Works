@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_multiple",
+  "source_file": "AREG2.sas",
+  "source_blob_sha": "7fac07d2d5a0a1a5c1c10f06641571c649b39922",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "PROC REG multiple linear regression (job score ~ 4 test scores) on inline DATALINES; self-contained, runs unmodified."
+}

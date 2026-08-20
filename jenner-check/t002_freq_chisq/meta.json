@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_chisq",
+  "source_file": "AFREQ5.sas",
+  "source_blob_sha": "8f7e68ad2ded7b19d50851252c65de93ecbe989d",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "PROC FREQ chi-square contingency table analysis (crime x drinker) on inline DATALINES with WEIGHT statement; self-contained, runs unmodified."
+}

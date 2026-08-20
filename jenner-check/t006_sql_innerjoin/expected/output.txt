@@ -1,0 +1,8 @@
+                                          Results of INNER Join (1-to-1 merge)
+
+SUBJ  AGE  YRS_SMOKE  SUBJECT  SBP  MARRIED
+----  ---  ---------  -------  ---  -------
+003    44         14  003      110        1
+001    34         12  001      120
+004    55         35  004       90        0
+006    21          3  006      100        1

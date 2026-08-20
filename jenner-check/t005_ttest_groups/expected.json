@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-20T11:29:43.234415+00:00",
+  "_captured_run_id": "r_d8eb958d5d8945f69072f574a2824411",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA ttest plots",
+    "NOTE: Multi-output DATA step splits stream into: ttest plots",
+    "NOTE: Processing inline DATALINES (15 lines)",
+    "NOTE: Wrote ttest (15 rows, 2 columns).",
+    "NOTE: Wrote plots (15 rows, 2 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

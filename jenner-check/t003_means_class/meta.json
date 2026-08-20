@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_means_class",
+  "source_file": "AMEANS2.sas",
+  "source_blob_sha": "2b913e2abbbb39b29cfcaed87ceec6c8006fdf8b",
+  "source_commit": "1bb418a9c08d1cb3b17dc5b038ae22da5aa31470",
+  "notes": "PROC SORT + PROC MEANS BY/CLASS group summary stats on inline DATALINES (fertilizer weight gain); self-contained, runs unmodified."
+}
